@@ -10,7 +10,7 @@ This short, hands-on tutorial will get you started with an R tool to implement M
 |---------|------|
 |Presentor(s) | Sandra Barragán |
 |Duration |60 min talk + 30 min Q&A |
-|Materials|[course materials](./Material_from-data-to-models.zip)|
+|Materials|[course materials](./2026-12-26_FromDataToModels.zip)|
 
 
 
